@@ -177,7 +177,7 @@ Where:
 Copy `.env.example` to `.env`:
 ```ini
 PORT=3000
-DATABASE_URL=postgresql://postgres:root123@localhost:5432/environment_incidents
+DATABASE_URL=postgresql://postgres:YOUR_DB_PASSWORD@localhost:5432/environment_incidents
 DB_SSL=false
 CORRELATION_RADIUS_KM=10
 CORRELATION_TIME_HOURS=48
