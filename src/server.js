@@ -1,0 +1,1 @@
+const app=require('./app');const {pool}=require('./config/db');const port=process.env.PORT||3000;app.listen(port,()=>console.log(`Environmental incident app running at http://localhost:${port}`));process.on('SIGINT',async()=>{await pool.end();process.exit(0)});

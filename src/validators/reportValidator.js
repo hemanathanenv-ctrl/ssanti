@@ -1,0 +1,5 @@
+const { body, validationResult } = require('express-validator');
+const categories = ['pollution','illegal dumping','forest fire','water contamination','wildlife incident','other'];
+const validateReport = [body('title').trim().isLength({ min: 3, max: 160 }).withMessage('Title must be 3 to 160 characters'), body('category').isIn(categories).withMessage('Choose a valid category'), body('description').trim().isLength({ min: 10, max: 4000 }).withMessage('Description must be 10 to 4000 characters'), body('latitude').isFloat({ min: -90, max: 90 }).withMessage('Latitude must be between -90 and 90'), body('longitude').isFloat({ min: -180, max: 180 }).withMessage('Longitude must be between -180 and 180'), body('incident_time').isISO8601().toDate().withMessage('Enter a valid incident date and time'), body('source_name').optional({ values: 'falsy' }).trim().isLength({ max: 160 })];
+function handleValidation(req, res, next) { const errors = validationResult(req); if (!errors.isEmpty()) return res.status(400).json({ error: 'Validation failed', details: errors.array() }); next(); }
+module.exports = { validateReport, handleValidation, categories };

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Human Review & Disambiguation Queue — Eco Incident Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <script>
+    (function() {
+      const saved = localStorage.getItem('eco_theme');
+      if (saved === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    })();
+  </script>
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Collapsible Enterprise Sidebar -->
+    <aside id="appSidebar" class="app-sidebar"></aside>
+
+    <!-- Main Workspace -->
+    <div class="app-main">
+      <!-- Enterprise Top Header -->
+      <header class="app-header">
+        <div class="header-left">
+          <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle navigation">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+          <div class="header-breadcrumbs">
+            <span>Console</span>
+            <span class="breadcrumb-separator">/</span>
+            <span class="breadcrumb-current">Human Review Queue</span>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <button id="refreshQueueBtn" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise" title="Refresh Review Queue">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+            Refresh Queue
+          </button>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <main class="page-container">
+        <!-- Title & Subtitle -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-2 border-bottom" style="border-color:var(--border-subtle) !important;">
+          <div>
+            <h1 style="font-size:1.5rem;font-weight:700;letter-spacing:-0.02em;margin:0 0 0.25rem 0;">Uncertainty-Aware Review Workspace</h1>
+            <p style="color:var(--text-secondary);margin:0;font-size:0.875rem;">Adjudicate ambiguous, borderline, or conflicting environmental incident correlations with full evidence auditability.</p>
+          </div>
+          <div id="pendingCountBadge" class="chip-coord" style="font-size:0.75rem;padding:0.35rem 0.75rem;color:var(--accent-amber);border-color:var(--accent-amber-border);">
+            Checking queue…
+          </div>
+        </div>
+
+        <!-- Adjudication Action Feedback Slot -->
+        <div id="reviewActionFeedback" class="mb-4"></div>
+
+        <!-- Review Queue Stream -->
+        <div id="reviewItemsStream">
+          <div class="empty-state-enterprise">
+            <div class="status-dot" style="margin:0 auto 1rem;width:16px;height:16px;background:#f59e0b;"></div>
+            Loading pending review items from database…
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/common.js"></script>
+  <script src="js/reviews.js"></script>
+</body>
+</html>

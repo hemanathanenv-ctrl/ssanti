@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Environmental Intelligence Overview — Eco Incident Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <script>
+    (function() {
+      const saved = localStorage.getItem('eco_theme');
+      if (saved === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    })();
+  </script>
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Collapsible Enterprise Sidebar -->
+    <aside id="appSidebar" class="app-sidebar"></aside>
+
+    <!-- Main Workspace -->
+    <div class="app-main">
+      <!-- Enterprise Top Header -->
+      <header class="app-header">
+        <div class="header-left">
+          <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle navigation">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+          <div class="header-breadcrumbs">
+            <span>Console</span>
+            <span class="breadcrumb-separator">/</span>
+            <span class="breadcrumb-current">Overview</span>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <a href="reports.html" class="btn-enterprise btn-emerald">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            Submit Report
+          </a>
+          <button id="refreshBtn" class="btn-enterprise btn-secondary-enterprise" title="Refresh Live Metrics">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <main class="page-container">
+        <!-- Hero Overview Banner -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-2 border-bottom" style="border-color:var(--border-subtle) !important;">
+          <div>
+            <h1 style="font-size:1.5rem;font-weight:700;letter-spacing:-0.02em;margin:0 0 0.25rem 0;">Environmental Intelligence Overview</h1>
+            <p style="color:var(--text-secondary);margin:0;font-size:0.875rem;">Geo-temporal-semantic correlation, consolidation telemetry, and evidence verification.</p>
+          </div>
+          <div style="font-family:var(--font-mono);font-size:0.75rem;color:var(--text-muted);background:var(--bg-card);padding:0.35rem 0.75rem;border-radius:6px;border:1px solid var(--border-subtle);" id="liveTimestamp">
+            Connecting...
+          </div>
+        </div>
+
+        <!-- Pending Review Callout Banner (shown if pending > 0) -->
+        <div id="reviewAlertBanner" class="alert-enterprise alert-warning-enterprise" style="display:none;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="min-width:20px;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          <div style="flex:1;">
+            <strong style="color:var(--accent-amber);font-size:0.875rem;">Action Required: Pending Ambiguous Correlations</strong>
+            <p style="margin:0.2rem 0 0.5rem 0;font-size:0.8125rem;">There are <span id="pendingCountText" style="font-weight:700;">0</span> report association(s) flagged for human verification due to borderline multi-signal scores or cross-category observations.</p>
+            <a href="reviews.html" class="btn-enterprise btn-amber btn-sm-enterprise">Open Review Queue &rarr;</a>
+          </div>
+        </div>
+
+        <!-- KPI Metric Cards Grid -->
+        <div class="kpi-grid">
+          <div class="kpi-card kpi-emerald">
+            <div class="kpi-header">
+              <span class="kpi-label">Total Submissions</span>
+              <div class="kpi-icon">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+              </div>
+            </div>
+            <div class="kpi-value" id="kpiReports">—</div>
+            <div class="kpi-subtext">Original immutable citizen & observer reports</div>
+          </div>
+
+          <div class="kpi-card kpi-mint">
+            <div class="kpi-header">
+              <span class="kpi-label">Consolidated Incidents</span>
+              <div class="kpi-icon">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              </div>
+            </div>
+            <div class="kpi-value" id="kpiIncidents">—</div>
+            <div class="kpi-subtext">Physical environmental events formed</div>
+          </div>
+
+          <div class="kpi-card kpi-cyan">
+            <div class="kpi-header">
+              <span class="kpi-label">Correlated Reports</span>
+              <div class="kpi-icon">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+              </div>
+            </div>
+            <div class="kpi-value" id="kpiGrouped">—</div>
+            <div class="kpi-subtext">Consolidated with existing events (Score &ge; 0.65)</div>
+          </div>
+
+          <div class="kpi-card kpi-amber">
+            <div class="kpi-header">
+              <span class="kpi-label">Human Review Queue</span>
+              <div class="kpi-icon">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+              </div>
+            </div>
+            <div class="kpi-value" id="kpiReviews" style="color:var(--accent-amber);">—</div>
+            <div class="kpi-subtext">Uncertain associations awaiting adjudication</div>
+          </div>
+        </div>
+
+        <!-- Analytics Charts Grid -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-bottom:1.5rem;" id="chartsGrid">
+          <div class="card-enterprise">
+            <div class="card-header-enterprise">
+              <h2 class="card-title-enterprise">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-emerald)" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                Incidents by Environmental Category
+              </h2>
+              <span style="font-size:0.75rem;color:var(--text-muted);">Real Database Aggregation</span>
+            </div>
+            <div class="card-body-enterprise" style="height:260px;position:relative;">
+              <canvas id="categoriesChart"></canvas>
+            </div>
+          </div>
+
+          <div class="card-enterprise">
+            <div class="card-header-enterprise">
+              <h2 class="card-title-enterprise">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a10 10 0 0 1 10 10"></path></svg>
+                Incident Lifecycle Status Distribution
+              </h2>
+              <span style="font-size:0.75rem;color:var(--text-muted);">Open · Under Review · Resolved</span>
+            </div>
+            <div class="card-body-enterprise" style="height:260px;position:relative;">
+              <canvas id="statusesChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Operational Activity Split -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;">
+          <!-- Recent Consolidated Incidents -->
+          <div class="card-enterprise">
+            <div class="card-header-enterprise">
+              <h2 class="card-title-enterprise">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                Recent Consolidated Incidents
+              </h2>
+              <a href="incidents.html" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise">View All &rarr;</a>
+            </div>
+            <div class="card-body-enterprise" style="padding:0;">
+              <div id="recentIncidentsList">
+                <div class="empty-state-enterprise">Loading incidents…</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recent Original Submissions -->
+          <div class="card-enterprise">
+            <div class="card-header-enterprise">
+              <h2 class="card-title-enterprise">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                Recent Incident Submissions
+              </h2>
+              <a href="reports.html" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise">New Report +</a>
+            </div>
+            <div class="card-body-enterprise" style="padding:0;">
+              <div id="recentReportsList">
+                <div class="empty-state-enterprise">Loading reports…</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

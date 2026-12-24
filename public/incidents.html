@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incident Explorer — Eco Incident Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <script>
+    (function() {
+      const saved = localStorage.getItem('eco_theme');
+      if (saved === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    })();
+  </script>
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Collapsible Enterprise Sidebar -->
+    <aside id="appSidebar" class="app-sidebar"></aside>
+
+    <!-- Main Workspace -->
+    <div class="app-main">
+      <!-- Enterprise Top Header -->
+      <header class="app-header">
+        <div class="header-left">
+          <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle navigation">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+          <div class="header-breadcrumbs">
+            <span>Console</span>
+            <span class="breadcrumb-separator">/</span>
+            <span class="breadcrumb-current">All Incidents</span>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <a href="reports.html" class="btn-enterprise btn-emerald">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            New Report
+          </a>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <main class="page-container">
+        <!-- Title & Subtitle -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-2 border-bottom" style="border-color:var(--border-subtle) !important;">
+          <div>
+            <h1 style="font-size:1.5rem;font-weight:700;letter-spacing:-0.02em;margin:0 0 0.25rem 0;">Consolidated Incident Explorer</h1>
+            <p style="color:var(--text-secondary);margin:0;font-size:0.875rem;">Browse, filter, and inspect physical environmental incidents correlated across geographic and temporal windows.</p>
+          </div>
+          <div id="totalCountBadge" class="chip-coord" style="font-size:0.75rem;padding:0.35rem 0.75rem;">
+            Querying...
+          </div>
+        </div>
+
+        <!-- Filter Toolbar -->
+        <div class="card-enterprise mb-4">
+          <div class="card-body-enterprise" style="padding:1rem;">
+            <form id="filtersForm" style="display:grid;grid-template-columns:2fr 1.2fr 1.2fr 1fr auto auto;gap:0.75rem;align-items:flex-end;">
+              <div>
+                <label class="form-label-enterprise" for="keywordInput">Keyword Search</label>
+                <input id="keywordInput" class="form-control-enterprise" name="keyword" placeholder="Search by incident title…">
+              </div>
+
+              <div>
+                <label class="form-label-enterprise" for="categorySelect">Category</label>
+                <select id="categorySelect" class="form-select-enterprise" name="category">
+                  <option value="">All Categories</option>
+                  <option value="pollution">Pollution</option>
+                  <option value="illegal dumping">Illegal Dumping</option>
+                  <option value="forest fire">Forest Fire</option>
+                  <option value="water contamination">Water Contamination</option>
+                  <option value="wildlife incident">Wildlife Incident</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="form-label-enterprise" for="statusSelect">Lifecycle Status</label>
+                <select id="statusSelect" class="form-select-enterprise" name="status">
+                  <option value="">All Statuses</option>
+                  <option value="Open">Open</option>
+                  <option value="Under Review">Under Review</option>
+                  <option value="Resolved">Resolved</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="form-label-enterprise" for="scoreInput">Min Correlation</label>
+                <input id="scoreInput" class="form-control-enterprise" name="minScore" type="number" min="0" max="1" step="0.05" placeholder="e.g. 0.65">
+              </div>
+
+              <div>
+                <button type="submit" class="btn-enterprise btn-emerald w-100" style="height:35px;">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  Filter
+                </button>
+              </div>
+
+              <div>
+                <button type="button" id="resetFiltersBtn" class="btn-enterprise btn-secondary-enterprise" style="height:35px;" title="Reset Filters">
+                  Reset
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Incidents Data Table -->
+        <div class="card-enterprise">
+          <div class="table-responsive-enterprise" style="border:none;">
+            <table class="table-enterprise">
+              <thead>
+                <tr>
+                  <th style="width:70px;">ID</th>
+                  <th>Incident Identification</th>
+                  <th>Geographic Coordinates</th>
+                  <th>Timeline Span</th>
+                  <th>Reports</th>
+                  <th>Avg Correlation</th>
+                  <th>Lifecycle Status</th>
+                  <th style="text-align:right;">Investigation</th>
+                </tr>
+              </thead>
+              <tbody id="incidentsTableBody">
+                <tr>
+                  <td colspan="8" class="empty-state-enterprise">Loading incidents from PostgreSQL database…</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Empty State Container -->
+          <div id="noResultsState" class="empty-state-enterprise" style="display:none;">
+            <svg class="empty-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <h3 style="font-size:1rem;color:var(--text-primary);margin-bottom:0.25rem;">No Incidents Match Search Criteria</h3>
+            <p style="font-size:0.8125rem;color:var(--text-muted);margin:0;">Try adjusting your keyword filter, status, or minimum correlation threshold.</p>
+          </div>
+
+          <!-- Pagination Footer -->
+          <div class="card-header-enterprise" style="border-top:1px solid var(--border-subtle);border-bottom:none;">
+            <div style="font-size:0.75rem;color:var(--text-muted);font-family:var(--font-mono);" id="paginationSummary">
+              Page 1 of 1
+            </div>
+            <div class="d-flex align-items-center" style="gap:0.5rem;">
+              <button id="prevBtn" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise" disabled>
+                &larr; Previous
+              </button>
+              <button id="nextBtn" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise" disabled>
+                Next &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/common.js"></script>
+  <script src="js/incidents.js"></script>
+</body>
+</html>

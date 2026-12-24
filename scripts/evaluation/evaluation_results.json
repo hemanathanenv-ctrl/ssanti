@@ -1,0 +1,204 @@
+{
+  "evaluatedAt": "2026-10-19T11:46:15.837Z",
+  "totalPairs": 116,
+  "dataset": {
+    "total": 116,
+    "relatedPositives": 72,
+    "unrelatedNegatives": 44
+  },
+  "methods": {
+    "baselineA_textOnlyJaccard": {
+      "metrics": {
+        "total": 116,
+        "tp": 0,
+        "fp": 0,
+        "tn": 44,
+        "fn": 72,
+        "accuracy": 0.3793,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "falseMergeRate": 0,
+        "reviewCount": 0,
+        "reviewRate": 0,
+        "runtimeMs": 6.33,
+        "threshold": "Jaccard >= 0.35"
+      },
+      "failureCasesCount": 72,
+      "sampleFailures": [
+        {
+          "pairId": "PAIR-001",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "jaccardScore": 0,
+          "reason": "False Negative (Paraphrase with low token overlap)"
+        },
+        {
+          "pairId": "PAIR-002",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "jaccardScore": 0.0625,
+          "reason": "False Negative (Paraphrase with low token overlap)"
+        },
+        {
+          "pairId": "PAIR-003",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "jaccardScore": 0.0667,
+          "reason": "False Negative (Paraphrase with low token overlap)"
+        },
+        {
+          "pairId": "PAIR-004",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "jaccardScore": 0,
+          "reason": "False Negative (Paraphrase with low token overlap)"
+        },
+        {
+          "pairId": "PAIR-005",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "jaccardScore": 0,
+          "reason": "False Negative (Paraphrase with low token overlap)"
+        }
+      ]
+    },
+    "baselineB_multiSignalJaccard": {
+      "metrics": {
+        "total": 116,
+        "tp": 46,
+        "fp": 1,
+        "tn": 43,
+        "fn": 26,
+        "accuracy": 0.7672,
+        "precision": 0.9787,
+        "recall": 0.6389,
+        "f1": 0.7731,
+        "falseMergeRate": 0.0227,
+        "reviewCount": 26,
+        "reviewRate": 0.2241,
+        "runtimeMs": 7.15,
+        "threshold": "Multi-Signal (C >= 0.65, G-decay 10km, T-decay 48h)"
+      },
+      "failureCasesCount": 27,
+      "sampleFailures": [
+        {
+          "pairId": "PAIR-002",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "score": 0.6311,
+          "decision": "needs_review",
+          "reason": "Candidate flagged for review: evidence score (0.63) is borderline within review range [0.5, 0.65)."
+        },
+        {
+          "pairId": "PAIR-003",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "score": 0.5885,
+          "decision": "needs_review",
+          "reason": "Candidate flagged for review: evidence score (0.59) is borderline within review range [0.5, 0.65)."
+        },
+        {
+          "pairId": "PAIR-005",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "score": 0.6124,
+          "decision": "needs_review",
+          "reason": "Candidate flagged for review: evidence score (0.61) is borderline within review range [0.5, 0.65)."
+        },
+        {
+          "pairId": "PAIR-009",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "score": 0.5685,
+          "decision": "needs_review",
+          "reason": "Candidate flagged for review: evidence score (0.57) is borderline within review range [0.5, 0.65)."
+        },
+        {
+          "pairId": "PAIR-011",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "score": 0.6124,
+          "decision": "needs_review",
+          "reason": "Candidate flagged for review: evidence score (0.61) is borderline within review range [0.5, 0.65)."
+        }
+      ]
+    },
+    "methodC_multiSignalTfIdf": {
+      "metrics": {
+        "total": 116,
+        "tp": 47,
+        "fp": 1,
+        "tn": 43,
+        "fn": 25,
+        "accuracy": 0.7759,
+        "precision": 0.9792,
+        "recall": 0.6528,
+        "f1": 0.7833,
+        "falseMergeRate": 0.0227,
+        "reviewCount": 25,
+        "reviewRate": 0.2155,
+        "runtimeMs": 239.03,
+        "threshold": "Multi-Signal TF-IDF (C >= 0.65, G-decay 10km, T-decay 48h)"
+      },
+      "failureCasesCount": 26,
+      "sampleFailures": [
+        {
+          "pairId": "PAIR-002",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "score": 0.6336,
+          "decision": "needs_review",
+          "reason": "Candidate flagged for review: evidence score (0.63) is borderline within review range [0.5, 0.65)."
+        },
+        {
+          "pairId": "PAIR-003",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "score": 0.5944,
+          "decision": "needs_review",
+          "reason": "Candidate flagged for review: evidence score (0.59) is borderline within review range [0.5, 0.65)."
+        },
+        {
+          "pairId": "PAIR-005",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "score": 0.6124,
+          "decision": "needs_review",
+          "reason": "Candidate flagged for review: evidence score (0.61) is borderline within review range [0.5, 0.65)."
+        },
+        {
+          "pairId": "PAIR-009",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "score": 0.5685,
+          "decision": "needs_review",
+          "reason": "Candidate flagged for review: evidence score (0.57) is borderline within review range [0.5, 0.65)."
+        },
+        {
+          "pairId": "PAIR-011",
+          "category": "Same Event (True Match)",
+          "groundTruth": 1,
+          "prediction": 0,
+          "score": 0.6124,
+          "decision": "needs_review",
+          "reason": "Candidate flagged for review: evidence score (0.61) is borderline within review range [0.5, 0.65)."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report Incident Intake Terminal — Eco Incident Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <script>
+    (function() {
+      const saved = localStorage.getItem('eco_theme');
+      if (saved === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    })();
+  </script>
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Collapsible Enterprise Sidebar -->
+    <aside id="appSidebar" class="app-sidebar"></aside>
+
+    <!-- Main Workspace -->
+    <div class="app-main">
+      <!-- Enterprise Top Header -->
+      <header class="app-header">
+        <div class="header-left">
+          <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle navigation">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+          <div class="header-breadcrumbs">
+            <span>Console</span>
+            <span class="breadcrumb-separator">/</span>
+            <span class="breadcrumb-current">Submit Report</span>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <a href="incidents.html" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise">
+            View All Incidents &rarr;
+          </a>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <main class="page-container">
+        <!-- Title & Subtitle -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-2 border-bottom" style="border-color:var(--border-subtle) !important;">
+          <div>
+            <h1 style="font-size:1.5rem;font-weight:700;letter-spacing:-0.02em;margin:0 0 0.25rem 0;">Environmental Incident Intake Terminal</h1>
+            <p style="color:var(--text-secondary);margin:0;font-size:0.875rem;">Submit citizen or field observer telemetry to evaluate real-time geo-temporal-semantic correlation.</p>
+          </div>
+          <span class="chip-coord">Automated Candidate Retrieval & Scoring</span>
+        </div>
+
+        <!-- Result / Feedback Banner Container -->
+        <div id="submissionResultSlot" class="mb-4"></div>
+
+        <!-- Intake Form Layout -->
+        <div class="card-enterprise">
+          <div class="card-header-enterprise">
+            <h2 class="card-title-enterprise">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-emerald)" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+              Report Telemetry Intake
+            </h2>
+            <span style="font-size:0.75rem;color:var(--text-muted);">Required Fields Marked with *</span>
+          </div>
+
+          <div class="card-body-enterprise">
+            <form id="intakeForm" novalidate>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;">
+                
+                <!-- Left Column: Incident Description -->
+                <div>
+                  <h3 style="font-size:0.875rem;font-weight:700;color:var(--text-primary);margin:0 0 1rem 0;text-transform:uppercase;letter-spacing:0.04em;">
+                    1. Incident Classification & Narrative
+                  </h3>
+
+                  <div class="mb-3">
+                    <label class="form-label-enterprise" for="reportTitle">Incident Title *</label>
+                    <input id="reportTitle" name="title" class="form-control-enterprise" required minlength="3" maxlength="160" placeholder="e.g. Thick oil sheen and fuel odor on Marina shoreline">
+                    <div style="font-size:0.6875rem;color:var(--text-muted);margin-top:0.25rem;">Concise summary of the observation (3–160 characters).</div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label-enterprise" for="reportCategory">Environmental Category *</label>
+                    <select id="reportCategory" name="category" class="form-select-enterprise" required>
+                      <option value="">Choose environmental category…</option>
+                      <option value="pollution">Pollution</option>
+                      <option value="water contamination">Water Contamination</option>
+                      <option value="forest fire">Forest Fire</option>
+                      <option value="illegal dumping">Illegal Dumping</option>
+                      <option value="wildlife incident">Wildlife Incident</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+
+                  <div class="mb-3">
+                    <div class="d-flex justify-content-between">
+                      <label class="form-label-enterprise" for="reportDescription">Detailed Description *</label>
+                      <span id="charCounter" style="font-size:0.6875rem;font-family:var(--font-mono);color:var(--text-muted);">0 / 4000</span>
+                    </div>
+                    <textarea id="reportDescription" name="description" class="form-control-enterprise" rows="5" required minlength="10" maxlength="4000" placeholder="Provide sensory details, estimated volume/spread, chemical smells, affected flora/fauna, or nearby waterbodies..."></textarea>
+                  </div>
+
+                  <div>
+                    <label class="form-label-enterprise" for="reportSource">Source / Reporter Identity (Optional)</label>
+                    <input id="reportSource" name="source_name" class="form-control-enterprise" maxlength="160" placeholder="e.g. Coast Guard Field Patrol / Citizen Observer">
+                  </div>
+                </div>
+
+                <!-- Right Column: Geolocation & Timing -->
+                <div>
+                  <h3 style="font-size:0.875rem;font-weight:700;color:var(--text-primary);margin:0 0 1rem 0;text-transform:uppercase;letter-spacing:0.04em;">
+                    2. Spatio-Temporal Coordinates
+                  </h3>
+
+                  <div class="mb-3">
+                    <label class="form-label-enterprise">Demonstration Location Presets</label>
+                    <div class="d-flex flex-wrap gap-1 mb-2">
+                      <button type="button" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise preset-btn" data-lat="13.0490" data-lon="80.2820" data-cat="pollution">
+                        Marina Beach
+                      </button>
+                      <button type="button" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise preset-btn" data-lat="12.9690" data-lon="80.1680" data-cat="forest fire">
+                        Guindy Reserve
+                      </button>
+                      <button type="button" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise preset-btn" data-lat="12.9165" data-lon="79.1325" data-cat="water contamination">
+                        Vellore Stream
+                      </button>
+                      <button type="button" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise preset-btn" data-lat="11.0168" data-lon="76.9558" data-cat="pollution">
+                        Coimbatore
+                      </button>
+                      <button type="button" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise preset-btn" data-lat="12.9716" data-lon="77.5946" data-cat="pollution">
+                        Peenya (Bengaluru)
+                      </button>
+                    </div>
+                  </div>
+
+                  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;" class="mb-3">
+                    <div>
+                      <label class="form-label-enterprise" for="reportLat">Latitude (-90 to 90) *</label>
+                      <input id="reportLat" name="latitude" type="number" step="any" min="-90" max="90" class="form-control-enterprise" required placeholder="e.g. 13.0490">
+                    </div>
+                    <div>
+                      <label class="form-label-enterprise" for="reportLon">Longitude (-180 to 180) *</label>
+                      <input id="reportLon" name="longitude" type="number" step="any" min="-180" max="180" class="form-control-enterprise" required placeholder="e.g. 80.2820">
+                    </div>
+                  </div>
+
+                  <div class="mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-1">
+                      <label class="form-label-enterprise" for="reportTime" style="margin-bottom:0;">Incident Timestamp *</label>
+                      <button type="button" id="nowTimeBtn" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise" style="font-size:0.6875rem;padding:0.15rem 0.4rem;">
+                        Set to Current Time
+                      </button>
+                    </div>
+                    <input id="reportTime" name="incident_time" type="datetime-local" class="form-control-enterprise" required>
+                  </div>
+
+                  <div style="background:var(--bg-canvas);border:1px solid var(--border-subtle);border-radius:6px;padding:1rem;">
+                    <div style="font-size:0.75rem;font-weight:600;color:var(--text-secondary);margin-bottom:0.25rem;">
+                      Engine Evaluation Parameters
+                    </div>
+                    <div style="font-size:0.6875rem;color:var(--text-muted);font-family:var(--font-mono);line-height:1.5;">
+                      • Radius Limit: 10.0 km (Haversine great-circle decay)<br>
+                      • Temporal Window: 48.0 hours (Linear decay)<br>
+                      • Formula: C = 0.40G + 0.30T + 0.30S<br>
+                      • Auto-Match: &ge; 0.65 | Review Range: [0.50, 0.65)
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Submit Button Bar -->
+              <div class="d-flex justify-content-between align-items-center mt-4 pt-3 border-top" style="border-color:var(--border-subtle)!important;">
+                <button type="button" id="clearFormBtn" class="btn-enterprise btn-secondary-enterprise">
+                  Clear Form
+                </button>
+                <button type="submit" id="submitReportBtn" class="btn-enterprise btn-emerald px-4">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Submit & Correlate Telemetry
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/common.js"></script>
+  <script src="js/reports.js"></script>
+</body>
+</html>

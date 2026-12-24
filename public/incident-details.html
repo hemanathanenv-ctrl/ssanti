@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incident Investigation Workspace — Eco Incident Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <script>
+    (function() {
+      const saved = localStorage.getItem('eco_theme');
+      if (saved === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    })();
+  </script>
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Collapsible Enterprise Sidebar -->
+    <aside id="appSidebar" class="app-sidebar"></aside>
+
+    <!-- Main Workspace -->
+    <div class="app-main">
+      <!-- Enterprise Top Header -->
+      <header class="app-header">
+        <div class="header-left">
+          <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle navigation">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+          <div class="header-breadcrumbs">
+            <span>Console</span>
+            <span class="breadcrumb-separator">/</span>
+            <a href="incidents.html" style="color:var(--text-muted);">Incidents</a>
+            <span class="breadcrumb-separator">/</span>
+            <span class="breadcrumb-current" id="headerBreadcrumbId">Investigation</span>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <a href="incidents.html" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise">
+            &larr; Back to Incidents
+          </a>
+          <button id="refreshDetailsBtn" class="btn-enterprise btn-secondary-enterprise btn-sm-enterprise" title="Refresh Incident">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <main class="page-container" id="detailsContainer">
+        <div class="empty-state-enterprise">
+          <div class="status-dot" style="margin:0 auto 1rem;width:16px;height:16px;"></div>
+          Loading incident investigation telemetry…
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/common.js"></script>
+  <script src="js/details.js"></script>
+</body>
+</html>

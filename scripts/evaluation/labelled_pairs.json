@@ -1,0 +1,2670 @@
+[
+  {
+    "pairId": "PAIR-001",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen Report 1",
+      "category": "pollution",
+      "description": "Dark oily sheen and strong petroleum smell on Marina shoreline.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Marina Beach Oil Sheen Report 2",
+      "category": "pollution",
+      "description": "Black oil-like residue floating in seawater along promenade.",
+      "latitude": 13.054,
+      "longitude": 80.286,
+      "incident_time": "2026-10-01T09:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-002",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen Report 1",
+      "category": "pollution",
+      "description": "Dark oily sheen and strong petroleum smell on Marina shoreline.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Marina Beach Oil Sheen Report 3",
+      "category": "pollution",
+      "description": "Fuel leak odor and dark surface film near beach surf zone.",
+      "latitude": 13.059,
+      "longitude": 80.28999999999999,
+      "incident_time": "2026-10-01T12:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-003",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen Report 1",
+      "category": "pollution",
+      "description": "Dark oily sheen and strong petroleum smell on Marina shoreline.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Marina Beach Oil Sheen Report 4",
+      "category": "pollution",
+      "description": "Petroleum slick washing onto sandy shore near fishing boats.",
+      "latitude": 13.064,
+      "longitude": 80.294,
+      "incident_time": "2026-10-01T14:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-004",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen Report 2",
+      "category": "pollution",
+      "description": "Black oil-like residue floating in seawater along promenade.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Marina Beach Oil Sheen Report 3",
+      "category": "pollution",
+      "description": "Fuel leak odor and dark surface film near beach surf zone.",
+      "latitude": 13.054,
+      "longitude": 80.286,
+      "incident_time": "2026-10-01T09:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-005",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen Report 2",
+      "category": "pollution",
+      "description": "Black oil-like residue floating in seawater along promenade.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Marina Beach Oil Sheen Report 4",
+      "category": "pollution",
+      "description": "Petroleum slick washing onto sandy shore near fishing boats.",
+      "latitude": 13.059,
+      "longitude": 80.28999999999999,
+      "incident_time": "2026-10-01T12:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-006",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen Report 3",
+      "category": "pollution",
+      "description": "Fuel leak odor and dark surface film near beach surf zone.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Marina Beach Oil Sheen Report 4",
+      "category": "pollution",
+      "description": "Petroleum slick washing onto sandy shore near fishing boats.",
+      "latitude": 13.054,
+      "longitude": 80.286,
+      "incident_time": "2026-10-01T09:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-007",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire Report 1",
+      "category": "forest fire",
+      "description": "Smoke rising from dry brush near reserve boundary.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Guindy Reserve Scrub Fire Report 2",
+      "category": "forest fire",
+      "description": "Flames spreading through scrub vegetation along perimeter fence.",
+      "latitude": 12.974,
+      "longitude": 80.17200000000001,
+      "incident_time": "2026-10-02T16:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-008",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire Report 1",
+      "category": "forest fire",
+      "description": "Smoke rising from dry brush near reserve boundary.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Guindy Reserve Scrub Fire Report 3",
+      "category": "forest fire",
+      "description": "Active brush fire with gray smoke plume over tree canopy.",
+      "latitude": 12.979,
+      "longitude": 80.176,
+      "incident_time": "2026-10-02T19:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-009",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire Report 1",
+      "category": "forest fire",
+      "description": "Smoke rising from dry brush near reserve boundary.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Guindy Reserve Scrub Fire Report 4",
+      "category": "forest fire",
+      "description": "Charred scrubland and small burning patches near forest trail.",
+      "latitude": 12.984,
+      "longitude": 80.18,
+      "incident_time": "2026-10-02T21:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-010",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire Report 2",
+      "category": "forest fire",
+      "description": "Flames spreading through scrub vegetation along perimeter fence.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Guindy Reserve Scrub Fire Report 3",
+      "category": "forest fire",
+      "description": "Active brush fire with gray smoke plume over tree canopy.",
+      "latitude": 12.974,
+      "longitude": 80.17200000000001,
+      "incident_time": "2026-10-02T16:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-011",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire Report 2",
+      "category": "forest fire",
+      "description": "Flames spreading through scrub vegetation along perimeter fence.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Guindy Reserve Scrub Fire Report 4",
+      "category": "forest fire",
+      "description": "Charred scrubland and small burning patches near forest trail.",
+      "latitude": 12.979,
+      "longitude": 80.176,
+      "incident_time": "2026-10-02T19:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-012",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire Report 3",
+      "category": "forest fire",
+      "description": "Active brush fire with gray smoke plume over tree canopy.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Guindy Reserve Scrub Fire Report 4",
+      "category": "forest fire",
+      "description": "Charred scrubland and small burning patches near forest trail.",
+      "latitude": 12.974,
+      "longitude": 80.17200000000001,
+      "incident_time": "2026-10-02T16:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-013",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Velachery Roadside Debris Dumping Report 1",
+      "category": "illegal dumping",
+      "description": "Broken tiles concrete blocks and construction debris dumped roadside.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-03T09:30:00Z"
+    },
+    "reportB": {
+      "title": "Velachery Roadside Debris Dumping Report 2",
+      "category": "illegal dumping",
+      "description": "Demolition waste and masonry rubble blocking public pedestrian pathway.",
+      "latitude": 13.071000000000002,
+      "longitude": 80.24900000000001,
+      "incident_time": "2026-10-03T12:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-014",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Velachery Roadside Debris Dumping Report 1",
+      "category": "illegal dumping",
+      "description": "Broken tiles concrete blocks and construction debris dumped roadside.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-03T09:30:00Z"
+    },
+    "reportB": {
+      "title": "Velachery Roadside Debris Dumping Report 3",
+      "category": "illegal dumping",
+      "description": "Truck dumped broken bricks and plaster sacks by service road.",
+      "latitude": 13.076,
+      "longitude": 80.253,
+      "incident_time": "2026-10-03T14:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-015",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Velachery Roadside Debris Dumping Report 1",
+      "category": "illegal dumping",
+      "description": "Broken tiles concrete blocks and construction debris dumped roadside.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-03T09:30:00Z"
+    },
+    "reportB": {
+      "title": "Velachery Roadside Debris Dumping Report 4",
+      "category": "illegal dumping",
+      "description": "Illegal pile of building refuse dumped beside storm drain.",
+      "latitude": 13.081000000000001,
+      "longitude": 80.257,
+      "incident_time": "2026-10-03T17:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-016",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Velachery Roadside Debris Dumping Report 2",
+      "category": "illegal dumping",
+      "description": "Demolition waste and masonry rubble blocking public pedestrian pathway.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-03T09:30:00Z"
+    },
+    "reportB": {
+      "title": "Velachery Roadside Debris Dumping Report 3",
+      "category": "illegal dumping",
+      "description": "Truck dumped broken bricks and plaster sacks by service road.",
+      "latitude": 13.071000000000002,
+      "longitude": 80.24900000000001,
+      "incident_time": "2026-10-03T12:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-017",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Velachery Roadside Debris Dumping Report 2",
+      "category": "illegal dumping",
+      "description": "Demolition waste and masonry rubble blocking public pedestrian pathway.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-03T09:30:00Z"
+    },
+    "reportB": {
+      "title": "Velachery Roadside Debris Dumping Report 4",
+      "category": "illegal dumping",
+      "description": "Illegal pile of building refuse dumped beside storm drain.",
+      "latitude": 13.076,
+      "longitude": 80.253,
+      "incident_time": "2026-10-03T14:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-018",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Velachery Roadside Debris Dumping Report 3",
+      "category": "illegal dumping",
+      "description": "Truck dumped broken bricks and plaster sacks by service road.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-03T09:30:00Z"
+    },
+    "reportB": {
+      "title": "Velachery Roadside Debris Dumping Report 4",
+      "category": "illegal dumping",
+      "description": "Illegal pile of building refuse dumped beside storm drain.",
+      "latitude": 13.071000000000002,
+      "longitude": 80.24900000000001,
+      "incident_time": "2026-10-03T12:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-019",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Vellore Canal Chemical Discoloration Report 1",
+      "category": "water contamination",
+      "description": "Stream water appears vivid dark green with acrid chemical odor.",
+      "latitude": 12.9165,
+      "longitude": 79.1325,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Vellore Canal Chemical Discoloration Report 2",
+      "category": "water contamination",
+      "description": "Chemical foam and green liquid floating down drainage canal.",
+      "latitude": 12.9215,
+      "longitude": 79.1365,
+      "incident_time": "2026-10-04T10:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-020",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Vellore Canal Chemical Discoloration Report 1",
+      "category": "water contamination",
+      "description": "Stream water appears vivid dark green with acrid chemical odor.",
+      "latitude": 12.9165,
+      "longitude": 79.1325,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Vellore Canal Chemical Discoloration Report 3",
+      "category": "water contamination",
+      "description": "Industrial wastewater discharge causing pungent fumes and green water.",
+      "latitude": 12.926499999999999,
+      "longitude": 79.14049999999999,
+      "incident_time": "2026-10-04T13:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-021",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Vellore Canal Chemical Discoloration Report 1",
+      "category": "water contamination",
+      "description": "Stream water appears vivid dark green with acrid chemical odor.",
+      "latitude": 12.9165,
+      "longitude": 79.1325,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Vellore Canal Chemical Discoloration Report 4",
+      "category": "water contamination",
+      "description": "Discolored canal stream with strong chemical stench near culvert.",
+      "latitude": 12.9315,
+      "longitude": 79.1445,
+      "incident_time": "2026-10-04T15:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-022",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Vellore Canal Chemical Discoloration Report 2",
+      "category": "water contamination",
+      "description": "Chemical foam and green liquid floating down drainage canal.",
+      "latitude": 12.9165,
+      "longitude": 79.1325,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Vellore Canal Chemical Discoloration Report 3",
+      "category": "water contamination",
+      "description": "Industrial wastewater discharge causing pungent fumes and green water.",
+      "latitude": 12.9215,
+      "longitude": 79.1365,
+      "incident_time": "2026-10-04T10:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-023",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Vellore Canal Chemical Discoloration Report 2",
+      "category": "water contamination",
+      "description": "Chemical foam and green liquid floating down drainage canal.",
+      "latitude": 12.9165,
+      "longitude": 79.1325,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Vellore Canal Chemical Discoloration Report 4",
+      "category": "water contamination",
+      "description": "Discolored canal stream with strong chemical stench near culvert.",
+      "latitude": 12.926499999999999,
+      "longitude": 79.14049999999999,
+      "incident_time": "2026-10-04T13:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-024",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Vellore Canal Chemical Discoloration Report 3",
+      "category": "water contamination",
+      "description": "Industrial wastewater discharge causing pungent fumes and green water.",
+      "latitude": 12.9165,
+      "longitude": 79.1325,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Vellore Canal Chemical Discoloration Report 4",
+      "category": "water contamination",
+      "description": "Discolored canal stream with strong chemical stench near culvert.",
+      "latitude": 12.9215,
+      "longitude": 79.1365,
+      "incident_time": "2026-10-04T10:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-025",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Vandalur Injured Deer Observation Report 1",
+      "category": "wildlife incident",
+      "description": "Injured deer standing beside forest access road unable to walk.",
+      "latitude": 12.87,
+      "longitude": 80.225,
+      "incident_time": "2026-10-05T06:30:00Z"
+    },
+    "reportB": {
+      "title": "Vandalur Injured Deer Observation Report 2",
+      "category": "wildlife incident",
+      "description": "Spotted deer with visible leg injury found near sanctuary perimeter fence.",
+      "latitude": 12.875,
+      "longitude": 80.229,
+      "incident_time": "2026-10-05T09:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-026",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Vandalur Injured Deer Observation Report 1",
+      "category": "wildlife incident",
+      "description": "Injured deer standing beside forest access road unable to walk.",
+      "latitude": 12.87,
+      "longitude": 80.225,
+      "incident_time": "2026-10-05T06:30:00Z"
+    },
+    "reportB": {
+      "title": "Vandalur Injured Deer Observation Report 3",
+      "category": "wildlife incident",
+      "description": "Distressed wildlife deer limping along forest roadside verge.",
+      "latitude": 12.879999999999999,
+      "longitude": 80.23299999999999,
+      "incident_time": "2026-10-05T11:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-027",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Vandalur Injured Deer Observation Report 1",
+      "category": "wildlife incident",
+      "description": "Injured deer standing beside forest access road unable to walk.",
+      "latitude": 12.87,
+      "longitude": 80.225,
+      "incident_time": "2026-10-05T06:30:00Z"
+    },
+    "reportB": {
+      "title": "Vandalur Injured Deer Observation Report 4",
+      "category": "wildlife incident",
+      "description": "Deer needing rescue after getting stuck near reserve boundary road.",
+      "latitude": 12.885,
+      "longitude": 80.237,
+      "incident_time": "2026-10-05T14:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-028",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Vandalur Injured Deer Observation Report 2",
+      "category": "wildlife incident",
+      "description": "Spotted deer with visible leg injury found near sanctuary perimeter fence.",
+      "latitude": 12.87,
+      "longitude": 80.225,
+      "incident_time": "2026-10-05T06:30:00Z"
+    },
+    "reportB": {
+      "title": "Vandalur Injured Deer Observation Report 3",
+      "category": "wildlife incident",
+      "description": "Distressed wildlife deer limping along forest roadside verge.",
+      "latitude": 12.875,
+      "longitude": 80.229,
+      "incident_time": "2026-10-05T09:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-029",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Vandalur Injured Deer Observation Report 2",
+      "category": "wildlife incident",
+      "description": "Spotted deer with visible leg injury found near sanctuary perimeter fence.",
+      "latitude": 12.87,
+      "longitude": 80.225,
+      "incident_time": "2026-10-05T06:30:00Z"
+    },
+    "reportB": {
+      "title": "Vandalur Injured Deer Observation Report 4",
+      "category": "wildlife incident",
+      "description": "Deer needing rescue after getting stuck near reserve boundary road.",
+      "latitude": 12.879999999999999,
+      "longitude": 80.23299999999999,
+      "incident_time": "2026-10-05T11:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-030",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Vandalur Injured Deer Observation Report 3",
+      "category": "wildlife incident",
+      "description": "Distressed wildlife deer limping along forest roadside verge.",
+      "latitude": 12.87,
+      "longitude": 80.225,
+      "incident_time": "2026-10-05T06:30:00Z"
+    },
+    "reportB": {
+      "title": "Vandalur Injured Deer Observation Report 4",
+      "category": "wildlife incident",
+      "description": "Deer needing rescue after getting stuck near reserve boundary road.",
+      "latitude": 12.875,
+      "longitude": 80.229,
+      "incident_time": "2026-10-05T09:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-031",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Adyar River Plastic Waste Accumulation Report 1",
+      "category": "pollution",
+      "description": "Dense plastic bottles and packaging accumulating along river bank.",
+      "latitude": 13.05,
+      "longitude": 80.28,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "reportB": {
+      "title": "Adyar River Plastic Waste Accumulation Report 2",
+      "category": "pollution",
+      "description": "Large floating mat of disposable plastic trash choking river outlet.",
+      "latitude": 13.055000000000001,
+      "longitude": 80.284,
+      "incident_time": "2026-10-06T12:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-032",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Adyar River Plastic Waste Accumulation Report 1",
+      "category": "pollution",
+      "description": "Dense plastic bottles and packaging accumulating along river bank.",
+      "latitude": 13.05,
+      "longitude": 80.28,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "reportB": {
+      "title": "Adyar River Plastic Waste Accumulation Report 3",
+      "category": "pollution",
+      "description": "Plastic containers and domestic litter trapped in river vegetation.",
+      "latitude": 13.06,
+      "longitude": 80.288,
+      "incident_time": "2026-10-06T15:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-033",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Adyar River Plastic Waste Accumulation Report 1",
+      "category": "pollution",
+      "description": "Dense plastic bottles and packaging accumulating along river bank.",
+      "latitude": 13.05,
+      "longitude": 80.28,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "reportB": {
+      "title": "Adyar River Plastic Waste Accumulation Report 4",
+      "category": "pollution",
+      "description": "River shoreline covered with plastic debris and synthetic waste.",
+      "latitude": 13.065000000000001,
+      "longitude": 80.292,
+      "incident_time": "2026-10-06T17:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-034",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Adyar River Plastic Waste Accumulation Report 2",
+      "category": "pollution",
+      "description": "Large floating mat of disposable plastic trash choking river outlet.",
+      "latitude": 13.05,
+      "longitude": 80.28,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "reportB": {
+      "title": "Adyar River Plastic Waste Accumulation Report 3",
+      "category": "pollution",
+      "description": "Plastic containers and domestic litter trapped in river vegetation.",
+      "latitude": 13.055000000000001,
+      "longitude": 80.284,
+      "incident_time": "2026-10-06T12:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-035",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Adyar River Plastic Waste Accumulation Report 2",
+      "category": "pollution",
+      "description": "Large floating mat of disposable plastic trash choking river outlet.",
+      "latitude": 13.05,
+      "longitude": 80.28,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "reportB": {
+      "title": "Adyar River Plastic Waste Accumulation Report 4",
+      "category": "pollution",
+      "description": "River shoreline covered with plastic debris and synthetic waste.",
+      "latitude": 13.06,
+      "longitude": 80.288,
+      "incident_time": "2026-10-06T15:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-036",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Adyar River Plastic Waste Accumulation Report 3",
+      "category": "pollution",
+      "description": "Plastic containers and domestic litter trapped in river vegetation.",
+      "latitude": 13.05,
+      "longitude": 80.28,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "reportB": {
+      "title": "Adyar River Plastic Waste Accumulation Report 4",
+      "category": "pollution",
+      "description": "River shoreline covered with plastic debris and synthetic waste.",
+      "latitude": 13.055000000000001,
+      "longitude": 80.284,
+      "incident_time": "2026-10-06T12:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-037",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Coimbatore Industrial Smoke Plume Report 1",
+      "category": "forest fire",
+      "description": "Smoke plume observed rising over western hill slopes.",
+      "latitude": 11.0168,
+      "longitude": 76.9558,
+      "incident_time": "2026-10-07T08:30:00Z"
+    },
+    "reportB": {
+      "title": "Coimbatore Industrial Smoke Plume Report 2",
+      "category": "forest fire",
+      "description": "Hillside brush fire smoke and burning vegetation haze.",
+      "latitude": 11.0218,
+      "longitude": 76.9598,
+      "incident_time": "2026-10-07T11:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-038",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Coimbatore Industrial Smoke Plume Report 1",
+      "category": "forest fire",
+      "description": "Smoke plume observed rising over western hill slopes.",
+      "latitude": 11.0168,
+      "longitude": 76.9558,
+      "incident_time": "2026-10-07T08:30:00Z"
+    },
+    "reportB": {
+      "title": "Coimbatore Industrial Smoke Plume Report 3",
+      "category": "forest fire",
+      "description": "Wildfire smoke spreading over Coimbatore foothill forests.",
+      "latitude": 11.0268,
+      "longitude": 76.96379999999999,
+      "incident_time": "2026-10-07T13:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-039",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Coimbatore Industrial Smoke Plume Report 1",
+      "category": "forest fire",
+      "description": "Smoke plume observed rising over western hill slopes.",
+      "latitude": 11.0168,
+      "longitude": 76.9558,
+      "incident_time": "2026-10-07T08:30:00Z"
+    },
+    "reportB": {
+      "title": "Coimbatore Industrial Smoke Plume Report 4",
+      "category": "forest fire",
+      "description": "Dense smoke and charred scrub on mountain border.",
+      "latitude": 11.0318,
+      "longitude": 76.9678,
+      "incident_time": "2026-10-07T16:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-040",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Coimbatore Industrial Smoke Plume Report 2",
+      "category": "forest fire",
+      "description": "Hillside brush fire smoke and burning vegetation haze.",
+      "latitude": 11.0168,
+      "longitude": 76.9558,
+      "incident_time": "2026-10-07T08:30:00Z"
+    },
+    "reportB": {
+      "title": "Coimbatore Industrial Smoke Plume Report 3",
+      "category": "forest fire",
+      "description": "Wildfire smoke spreading over Coimbatore foothill forests.",
+      "latitude": 11.0218,
+      "longitude": 76.9598,
+      "incident_time": "2026-10-07T11:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-041",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Coimbatore Industrial Smoke Plume Report 2",
+      "category": "forest fire",
+      "description": "Hillside brush fire smoke and burning vegetation haze.",
+      "latitude": 11.0168,
+      "longitude": 76.9558,
+      "incident_time": "2026-10-07T08:30:00Z"
+    },
+    "reportB": {
+      "title": "Coimbatore Industrial Smoke Plume Report 4",
+      "category": "forest fire",
+      "description": "Dense smoke and charred scrub on mountain border.",
+      "latitude": 11.0268,
+      "longitude": 76.96379999999999,
+      "incident_time": "2026-10-07T13:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-042",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Coimbatore Industrial Smoke Plume Report 3",
+      "category": "forest fire",
+      "description": "Wildfire smoke spreading over Coimbatore foothill forests.",
+      "latitude": 11.0168,
+      "longitude": 76.9558,
+      "incident_time": "2026-10-07T08:30:00Z"
+    },
+    "reportB": {
+      "title": "Coimbatore Industrial Smoke Plume Report 4",
+      "category": "forest fire",
+      "description": "Dense smoke and charred scrub on mountain border.",
+      "latitude": 11.0218,
+      "longitude": 76.9598,
+      "incident_time": "2026-10-07T11:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-043",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Report 1",
+      "category": "pollution",
+      "description": "Severe chemical solvent smell and oily drain water in industrial area.",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "incident_time": "2026-10-08T09:00:00Z"
+    },
+    "reportB": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Report 2",
+      "category": "pollution",
+      "description": "Intense solvent vapors and petroleum odor rising from open drain.",
+      "latitude": 12.976600000000001,
+      "longitude": 77.5986,
+      "incident_time": "2026-10-08T11:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-044",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Report 1",
+      "category": "pollution",
+      "description": "Severe chemical solvent smell and oily drain water in industrial area.",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "incident_time": "2026-10-08T09:00:00Z"
+    },
+    "reportB": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Report 3",
+      "category": "pollution",
+      "description": "Acrid chemical fumes and oily film in stormwater channel.",
+      "latitude": 12.9816,
+      "longitude": 77.6026,
+      "incident_time": "2026-10-08T14:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-045",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Report 1",
+      "category": "pollution",
+      "description": "Severe chemical solvent smell and oily drain water in industrial area.",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "incident_time": "2026-10-08T09:00:00Z"
+    },
+    "reportB": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Report 4",
+      "category": "pollution",
+      "description": "Strong petroleum and solvent odor near industrial factory gates.",
+      "latitude": 12.986600000000001,
+      "longitude": 77.6066,
+      "incident_time": "2026-10-08T16:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-046",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Report 2",
+      "category": "pollution",
+      "description": "Intense solvent vapors and petroleum odor rising from open drain.",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "incident_time": "2026-10-08T09:00:00Z"
+    },
+    "reportB": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Report 3",
+      "category": "pollution",
+      "description": "Acrid chemical fumes and oily film in stormwater channel.",
+      "latitude": 12.976600000000001,
+      "longitude": 77.5986,
+      "incident_time": "2026-10-08T11:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-047",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Report 2",
+      "category": "pollution",
+      "description": "Intense solvent vapors and petroleum odor rising from open drain.",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "incident_time": "2026-10-08T09:00:00Z"
+    },
+    "reportB": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Report 4",
+      "category": "pollution",
+      "description": "Strong petroleum and solvent odor near industrial factory gates.",
+      "latitude": 12.9816,
+      "longitude": 77.6026,
+      "incident_time": "2026-10-08T14:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-048",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Report 3",
+      "category": "pollution",
+      "description": "Acrid chemical fumes and oily film in stormwater channel.",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "incident_time": "2026-10-08T09:00:00Z"
+    },
+    "reportB": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Report 4",
+      "category": "pollution",
+      "description": "Strong petroleum and solvent odor near industrial factory gates.",
+      "latitude": 12.976600000000001,
+      "longitude": 77.5986,
+      "incident_time": "2026-10-08T11:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-049",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Ennore Tidal Creek Runoff Report 1",
+      "category": "pollution",
+      "description": "Unidentified dark liquid trickling into tidal creek mouth.",
+      "latitude": 13.2,
+      "longitude": 80.32,
+      "incident_time": "2026-10-09T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Ennore Tidal Creek Runoff Report 2",
+      "category": "pollution",
+      "description": "Chemical film and dark discolored plume spreading in creek water.",
+      "latitude": 13.205,
+      "longitude": 80.324,
+      "incident_time": "2026-10-09T09:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-050",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Ennore Tidal Creek Runoff Report 1",
+      "category": "pollution",
+      "description": "Unidentified dark liquid trickling into tidal creek mouth.",
+      "latitude": 13.2,
+      "longitude": 80.32,
+      "incident_time": "2026-10-09T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Ennore Tidal Creek Runoff Report 3",
+      "category": "pollution",
+      "description": "Surface sheen and slight chemical odor near creek bridge channel.",
+      "latitude": 13.209999999999999,
+      "longitude": 80.32799999999999,
+      "incident_time": "2026-10-09T12:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-051",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Ennore Tidal Creek Runoff Report 1",
+      "category": "pollution",
+      "description": "Unidentified dark liquid trickling into tidal creek mouth.",
+      "latitude": 13.2,
+      "longitude": 80.32,
+      "incident_time": "2026-10-09T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Ennore Tidal Creek Runoff Report 4",
+      "category": "pollution",
+      "description": "Discoloration and oily residue observed along tidal creek bank.",
+      "latitude": 13.215,
+      "longitude": 80.332,
+      "incident_time": "2026-10-09T14:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-052",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Ennore Tidal Creek Runoff Report 2",
+      "category": "pollution",
+      "description": "Chemical film and dark discolored plume spreading in creek water.",
+      "latitude": 13.2,
+      "longitude": 80.32,
+      "incident_time": "2026-10-09T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Ennore Tidal Creek Runoff Report 3",
+      "category": "pollution",
+      "description": "Surface sheen and slight chemical odor near creek bridge channel.",
+      "latitude": 13.205,
+      "longitude": 80.324,
+      "incident_time": "2026-10-09T09:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-053",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Ennore Tidal Creek Runoff Report 2",
+      "category": "pollution",
+      "description": "Chemical film and dark discolored plume spreading in creek water.",
+      "latitude": 13.2,
+      "longitude": 80.32,
+      "incident_time": "2026-10-09T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Ennore Tidal Creek Runoff Report 4",
+      "category": "pollution",
+      "description": "Discoloration and oily residue observed along tidal creek bank.",
+      "latitude": 13.209999999999999,
+      "longitude": 80.32799999999999,
+      "incident_time": "2026-10-09T12:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-054",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Ennore Tidal Creek Runoff Report 3",
+      "category": "pollution",
+      "description": "Surface sheen and slight chemical odor near creek bridge channel.",
+      "latitude": 13.2,
+      "longitude": 80.32,
+      "incident_time": "2026-10-09T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Ennore Tidal Creek Runoff Report 4",
+      "category": "pollution",
+      "description": "Discoloration and oily residue observed along tidal creek bank.",
+      "latitude": 13.205,
+      "longitude": 80.324,
+      "incident_time": "2026-10-09T09:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-055",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Ambattur Sewage Line Overflow Report 1",
+      "category": "water contamination",
+      "description": "Untreated domestic sewage flooding street from ruptured sewer main.",
+      "latitude": 13.09,
+      "longitude": 80.16,
+      "incident_time": "2026-10-10T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Ambattur Sewage Line Overflow Report 2",
+      "category": "water contamination",
+      "description": "Black wastewater overflowing onto public road with foul odor.",
+      "latitude": 13.095,
+      "longitude": 80.164,
+      "incident_time": "2026-10-10T10:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-056",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Ambattur Sewage Line Overflow Report 1",
+      "category": "water contamination",
+      "description": "Untreated domestic sewage flooding street from ruptured sewer main.",
+      "latitude": 13.09,
+      "longitude": 80.16,
+      "incident_time": "2026-10-10T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Ambattur Sewage Line Overflow Report 3",
+      "category": "water contamination",
+      "description": "Severe sewage overflow inundating roadside ditch and pavement.",
+      "latitude": 13.1,
+      "longitude": 80.16799999999999,
+      "incident_time": "2026-10-10T13:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-057",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Ambattur Sewage Line Overflow Report 1",
+      "category": "water contamination",
+      "description": "Untreated domestic sewage flooding street from ruptured sewer main.",
+      "latitude": 13.09,
+      "longitude": 80.16,
+      "incident_time": "2026-10-10T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Ambattur Sewage Line Overflow Report 4",
+      "category": "water contamination",
+      "description": "Stagnant foul effluent pooling around pedestrian crossing.",
+      "latitude": 13.105,
+      "longitude": 80.172,
+      "incident_time": "2026-10-10T15:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-058",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Ambattur Sewage Line Overflow Report 2",
+      "category": "water contamination",
+      "description": "Black wastewater overflowing onto public road with foul odor.",
+      "latitude": 13.09,
+      "longitude": 80.16,
+      "incident_time": "2026-10-10T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Ambattur Sewage Line Overflow Report 3",
+      "category": "water contamination",
+      "description": "Severe sewage overflow inundating roadside ditch and pavement.",
+      "latitude": 13.095,
+      "longitude": 80.164,
+      "incident_time": "2026-10-10T10:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-059",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Ambattur Sewage Line Overflow Report 2",
+      "category": "water contamination",
+      "description": "Black wastewater overflowing onto public road with foul odor.",
+      "latitude": 13.09,
+      "longitude": 80.16,
+      "incident_time": "2026-10-10T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Ambattur Sewage Line Overflow Report 4",
+      "category": "water contamination",
+      "description": "Stagnant foul effluent pooling around pedestrian crossing.",
+      "latitude": 13.1,
+      "longitude": 80.16799999999999,
+      "incident_time": "2026-10-10T13:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-060",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Ambattur Sewage Line Overflow Report 3",
+      "category": "water contamination",
+      "description": "Severe sewage overflow inundating roadside ditch and pavement.",
+      "latitude": 13.09,
+      "longitude": 80.16,
+      "incident_time": "2026-10-10T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Ambattur Sewage Line Overflow Report 4",
+      "category": "water contamination",
+      "description": "Stagnant foul effluent pooling around pedestrian crossing.",
+      "latitude": 13.095,
+      "longitude": 80.164,
+      "incident_time": "2026-10-10T10:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-061",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Madurai River Chemical Dumping Report 1",
+      "category": "water contamination",
+      "description": "Dark chemical discharge entering river water near Madurai bridge.",
+      "latitude": 9.9252,
+      "longitude": 78.1198,
+      "incident_time": "2026-10-11T11:00:00Z"
+    },
+    "reportB": {
+      "title": "Madurai River Chemical Dumping Report 2",
+      "category": "water contamination",
+      "description": "Industrial dye effluents turning river water purple and foul.",
+      "latitude": 9.930200000000001,
+      "longitude": 78.1238,
+      "incident_time": "2026-10-11T13:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-062",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Madurai River Chemical Dumping Report 1",
+      "category": "water contamination",
+      "description": "Dark chemical discharge entering river water near Madurai bridge.",
+      "latitude": 9.9252,
+      "longitude": 78.1198,
+      "incident_time": "2026-10-11T11:00:00Z"
+    },
+    "reportB": {
+      "title": "Madurai River Chemical Dumping Report 3",
+      "category": "water contamination",
+      "description": "Untreated textile chemical waste floating in river stream.",
+      "latitude": 9.9352,
+      "longitude": 78.1278,
+      "incident_time": "2026-10-11T16:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-063",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Madurai River Chemical Dumping Report 1",
+      "category": "water contamination",
+      "description": "Dark chemical discharge entering river water near Madurai bridge.",
+      "latitude": 9.9252,
+      "longitude": 78.1198,
+      "incident_time": "2026-10-11T11:00:00Z"
+    },
+    "reportB": {
+      "title": "Madurai River Chemical Dumping Report 4",
+      "category": "water contamination",
+      "description": "Strong dye odor and discolored runoff entering riverbed.",
+      "latitude": 9.9402,
+      "longitude": 78.1318,
+      "incident_time": "2026-10-11T18:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-064",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Madurai River Chemical Dumping Report 2",
+      "category": "water contamination",
+      "description": "Industrial dye effluents turning river water purple and foul.",
+      "latitude": 9.9252,
+      "longitude": 78.1198,
+      "incident_time": "2026-10-11T11:00:00Z"
+    },
+    "reportB": {
+      "title": "Madurai River Chemical Dumping Report 3",
+      "category": "water contamination",
+      "description": "Untreated textile chemical waste floating in river stream.",
+      "latitude": 9.930200000000001,
+      "longitude": 78.1238,
+      "incident_time": "2026-10-11T13:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-065",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Madurai River Chemical Dumping Report 2",
+      "category": "water contamination",
+      "description": "Industrial dye effluents turning river water purple and foul.",
+      "latitude": 9.9252,
+      "longitude": 78.1198,
+      "incident_time": "2026-10-11T11:00:00Z"
+    },
+    "reportB": {
+      "title": "Madurai River Chemical Dumping Report 4",
+      "category": "water contamination",
+      "description": "Strong dye odor and discolored runoff entering riverbed.",
+      "latitude": 9.9352,
+      "longitude": 78.1278,
+      "incident_time": "2026-10-11T16:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-066",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Madurai River Chemical Dumping Report 3",
+      "category": "water contamination",
+      "description": "Untreated textile chemical waste floating in river stream.",
+      "latitude": 9.9252,
+      "longitude": 78.1198,
+      "incident_time": "2026-10-11T11:00:00Z"
+    },
+    "reportB": {
+      "title": "Madurai River Chemical Dumping Report 4",
+      "category": "water contamination",
+      "description": "Strong dye odor and discolored runoff entering riverbed.",
+      "latitude": 9.930200000000001,
+      "longitude": 78.1238,
+      "incident_time": "2026-10-11T13:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-067",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Tirupati Foothills Brush Fire Report 1",
+      "category": "forest fire",
+      "description": "Smoke and burning brush visible along temple foothill path.",
+      "latitude": 13.6288,
+      "longitude": 79.4192,
+      "incident_time": "2026-10-12T15:00:00Z"
+    },
+    "reportB": {
+      "title": "Tirupati Foothills Brush Fire Report 2",
+      "category": "forest fire",
+      "description": "Wildfire flames creeping along dry ridge forest vegetation.",
+      "latitude": 13.6338,
+      "longitude": 79.42320000000001,
+      "incident_time": "2026-10-12T17:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-068",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Tirupati Foothills Brush Fire Report 1",
+      "category": "forest fire",
+      "description": "Smoke and burning brush visible along temple foothill path.",
+      "latitude": 13.6288,
+      "longitude": 79.4192,
+      "incident_time": "2026-10-12T15:00:00Z"
+    },
+    "reportB": {
+      "title": "Tirupati Foothills Brush Fire Report 3",
+      "category": "forest fire",
+      "description": "Scrub fire sending gray smoke over pilgrimage access route.",
+      "latitude": 13.6388,
+      "longitude": 79.4272,
+      "incident_time": "2026-10-12T20:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-069",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Tirupati Foothills Brush Fire Report 1",
+      "category": "forest fire",
+      "description": "Smoke and burning brush visible along temple foothill path.",
+      "latitude": 13.6288,
+      "longitude": 79.4192,
+      "incident_time": "2026-10-12T15:00:00Z"
+    },
+    "reportB": {
+      "title": "Tirupati Foothills Brush Fire Report 4",
+      "category": "forest fire",
+      "description": "Brush burning and charred trees observed on lower hill slopes.",
+      "latitude": 13.6438,
+      "longitude": 79.4312,
+      "incident_time": "2026-10-12T22:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-070",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Tirupati Foothills Brush Fire Report 2",
+      "category": "forest fire",
+      "description": "Wildfire flames creeping along dry ridge forest vegetation.",
+      "latitude": 13.6288,
+      "longitude": 79.4192,
+      "incident_time": "2026-10-12T15:00:00Z"
+    },
+    "reportB": {
+      "title": "Tirupati Foothills Brush Fire Report 3",
+      "category": "forest fire",
+      "description": "Scrub fire sending gray smoke over pilgrimage access route.",
+      "latitude": 13.6338,
+      "longitude": 79.42320000000001,
+      "incident_time": "2026-10-12T17:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-071",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Tirupati Foothills Brush Fire Report 2",
+      "category": "forest fire",
+      "description": "Wildfire flames creeping along dry ridge forest vegetation.",
+      "latitude": 13.6288,
+      "longitude": 79.4192,
+      "incident_time": "2026-10-12T15:00:00Z"
+    },
+    "reportB": {
+      "title": "Tirupati Foothills Brush Fire Report 4",
+      "category": "forest fire",
+      "description": "Brush burning and charred trees observed on lower hill slopes.",
+      "latitude": 13.6388,
+      "longitude": 79.4272,
+      "incident_time": "2026-10-12T20:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-072",
+    "scenarioCategory": "Same Event (True Match)",
+    "groundTruth": 1,
+    "reportA": {
+      "title": "Tirupati Foothills Brush Fire Report 3",
+      "category": "forest fire",
+      "description": "Scrub fire sending gray smoke over pilgrimage access route.",
+      "latitude": 13.6288,
+      "longitude": 79.4192,
+      "incident_time": "2026-10-12T15:00:00Z"
+    },
+    "reportB": {
+      "title": "Tirupati Foothills Brush Fire Report 4",
+      "category": "forest fire",
+      "description": "Brush burning and charred trees observed on lower hill slopes.",
+      "latitude": 13.6338,
+      "longitude": 79.42320000000001,
+      "incident_time": "2026-10-12T17:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-073",
+    "scenarioCategory": "Similar Text, Distant Location (Chennai vs Bengaluru)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen",
+      "category": "pollution",
+      "description": "Dark oily sheen and strong petroleum smell on Marina shoreline.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor",
+      "category": "pollution",
+      "description": "Severe chemical solvent smell and oily drain water in industrial area.",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-074",
+    "scenarioCategory": "Similar Text, Distant Location (Marina vs Peenya)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen",
+      "category": "pollution",
+      "description": "Black oil-like residue floating in seawater along promenade.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor",
+      "category": "pollution",
+      "description": "Intense solvent vapors and petroleum odor rising from open drain.",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-075",
+    "scenarioCategory": "Similar Text, Distant Location (Guindy Fire vs Coimbatore Fire)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire",
+      "category": "forest fire",
+      "description": "Smoke rising from dry brush near reserve boundary.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Coimbatore Industrial Smoke Plume",
+      "category": "forest fire",
+      "description": "Smoke plume observed rising over western hill slopes.",
+      "latitude": 11.0168,
+      "longitude": 76.9558,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-076",
+    "scenarioCategory": "Similar Text, Distant Location (Scrub Fire Guindy vs Coimbatore)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire",
+      "category": "forest fire",
+      "description": "Flames spreading through scrub vegetation along perimeter fence.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Coimbatore Industrial Smoke Plume",
+      "category": "forest fire",
+      "description": "Hillside brush fire smoke and burning vegetation haze.",
+      "latitude": 11.0168,
+      "longitude": 76.9558,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-077",
+    "scenarioCategory": "Similar Text, Distant Location (Guindy Fire vs Tirupati Fire)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire",
+      "category": "forest fire",
+      "description": "Active brush fire with gray smoke plume over tree canopy.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Tirupati Foothills Brush Fire",
+      "category": "forest fire",
+      "description": "Smoke and burning brush visible along temple foothill path.",
+      "latitude": 13.6288,
+      "longitude": 79.4192,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-078",
+    "scenarioCategory": "Similar Text, Distant Location (Vellore Canal vs Madurai River)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Vellore Canal Chemical Discoloration",
+      "category": "water contamination",
+      "description": "Stream water appears vivid dark green with acrid chemical odor.",
+      "latitude": 12.9165,
+      "longitude": 79.1325,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Madurai River Chemical Dumping",
+      "category": "water contamination",
+      "description": "Dark chemical discharge entering river water near Madurai bridge.",
+      "latitude": 9.9252,
+      "longitude": 78.1198,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-079",
+    "scenarioCategory": "Similar Text, Distant Location (Chemical Stream Vellore vs Madurai)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Vellore Canal Chemical Discoloration",
+      "category": "water contamination",
+      "description": "Chemical foam and green liquid floating down drainage canal.",
+      "latitude": 12.9165,
+      "longitude": 79.1325,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Madurai River Chemical Dumping",
+      "category": "water contamination",
+      "description": "Industrial dye effluents turning river water purple and foul.",
+      "latitude": 9.9252,
+      "longitude": 78.1198,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-080",
+    "scenarioCategory": "Different Topics, Same City (Plastic Litter vs Construction Dumping)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Adyar River Plastic Waste Accumulation",
+      "category": "pollution",
+      "description": "Dense plastic bottles and packaging accumulating along river bank.",
+      "latitude": 13.05,
+      "longitude": 80.28,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "reportB": {
+      "title": "Velachery Roadside Debris Dumping",
+      "category": "illegal dumping",
+      "description": "Broken tiles concrete blocks and construction debris dumped roadside.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-081",
+    "scenarioCategory": "Similar Text, Borderline Distance (Marina vs Ennore Creek ~22km)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen",
+      "category": "pollution",
+      "description": "Dark oily sheen and strong petroleum smell on Marina shoreline.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Ennore Tidal Creek Runoff",
+      "category": "pollution",
+      "description": "Unidentified dark liquid trickling into tidal creek mouth.",
+      "latitude": 13.2,
+      "longitude": 80.32,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-082",
+    "scenarioCategory": "Similar Text, Distant Creek (Marina Oil vs Ennore Creek)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen",
+      "category": "pollution",
+      "description": "Fuel leak odor and dark surface film near beach surf zone.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Ennore Tidal Creek Runoff",
+      "category": "pollution",
+      "description": "Chemical film and dark discolored plume spreading in creek water.",
+      "latitude": 13.2,
+      "longitude": 80.32,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-083",
+    "scenarioCategory": "Same Location, Different Time Window (> 48h)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen Initial",
+      "category": "pollution",
+      "description": "Dark oily sheen and strong petroleum smell on Marina shoreline.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Marina Beach Oil Sheen Subsequent Unrelated Event",
+      "category": "pollution",
+      "description": "Black oil-like residue floating in seawater along promenade.",
+      "latitude": 13.051,
+      "longitude": 80.28399999999999,
+      "incident_time": "2026-10-04T07:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": false
+  },
+  {
+    "pairId": "PAIR-084",
+    "scenarioCategory": "Same Location, Different Time Window (> 48h)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire Initial",
+      "category": "forest fire",
+      "description": "Smoke rising from dry brush near reserve boundary.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Guindy Reserve Scrub Fire Subsequent Unrelated Event",
+      "category": "forest fire",
+      "description": "Flames spreading through scrub vegetation along perimeter fence.",
+      "latitude": 12.971,
+      "longitude": 80.17,
+      "incident_time": "2026-10-06T14:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": false
+  },
+  {
+    "pairId": "PAIR-085",
+    "scenarioCategory": "Same Location, Different Time Window (> 48h)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Velachery Roadside Debris Dumping Initial",
+      "category": "illegal dumping",
+      "description": "Broken tiles concrete blocks and construction debris dumped roadside.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-03T09:30:00Z"
+    },
+    "reportB": {
+      "title": "Velachery Roadside Debris Dumping Subsequent Unrelated Event",
+      "category": "illegal dumping",
+      "description": "Demolition waste and masonry rubble blocking public pedestrian pathway.",
+      "latitude": 13.068000000000001,
+      "longitude": 80.247,
+      "incident_time": "2026-10-08T09:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": false
+  },
+  {
+    "pairId": "PAIR-086",
+    "scenarioCategory": "Same Location, Different Time Window (> 48h)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Vellore Canal Chemical Discoloration Initial",
+      "category": "water contamination",
+      "description": "Stream water appears vivid dark green with acrid chemical odor.",
+      "latitude": 12.9165,
+      "longitude": 79.1325,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Vellore Canal Chemical Discoloration Subsequent Unrelated Event",
+      "category": "water contamination",
+      "description": "Chemical foam and green liquid floating down drainage canal.",
+      "latitude": 12.9185,
+      "longitude": 79.13449999999999,
+      "incident_time": "2026-10-10T08:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": false
+  },
+  {
+    "pairId": "PAIR-087",
+    "scenarioCategory": "Same Location, Different Time Window (> 48h)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Vandalur Injured Deer Observation Initial",
+      "category": "wildlife incident",
+      "description": "Injured deer standing beside forest access road unable to walk.",
+      "latitude": 12.87,
+      "longitude": 80.225,
+      "incident_time": "2026-10-05T06:30:00Z"
+    },
+    "reportB": {
+      "title": "Vandalur Injured Deer Observation Subsequent Unrelated Event",
+      "category": "wildlife incident",
+      "description": "Spotted deer with visible leg injury found near sanctuary perimeter fence.",
+      "latitude": 12.872,
+      "longitude": 80.22699999999999,
+      "incident_time": "2026-10-12T06:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": false
+  },
+  {
+    "pairId": "PAIR-088",
+    "scenarioCategory": "Same Location, Different Time Window (> 48h)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Adyar River Plastic Waste Accumulation Initial",
+      "category": "pollution",
+      "description": "Dense plastic bottles and packaging accumulating along river bank.",
+      "latitude": 13.05,
+      "longitude": 80.28,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "reportB": {
+      "title": "Adyar River Plastic Waste Accumulation Subsequent Unrelated Event",
+      "category": "pollution",
+      "description": "Large floating mat of disposable plastic trash choking river outlet.",
+      "latitude": 13.052000000000001,
+      "longitude": 80.282,
+      "incident_time": "2026-10-14T10:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": false
+  },
+  {
+    "pairId": "PAIR-089",
+    "scenarioCategory": "Same Location, Different Time Window (> 48h)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Coimbatore Industrial Smoke Plume Initial",
+      "category": "forest fire",
+      "description": "Smoke plume observed rising over western hill slopes.",
+      "latitude": 11.0168,
+      "longitude": 76.9558,
+      "incident_time": "2026-10-07T08:30:00Z"
+    },
+    "reportB": {
+      "title": "Coimbatore Industrial Smoke Plume Subsequent Unrelated Event",
+      "category": "forest fire",
+      "description": "Hillside brush fire smoke and burning vegetation haze.",
+      "latitude": 11.0188,
+      "longitude": 76.95779999999999,
+      "incident_time": "2026-10-16T08:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": false
+  },
+  {
+    "pairId": "PAIR-090",
+    "scenarioCategory": "Same Location, Different Time Window (> 48h)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Initial",
+      "category": "pollution",
+      "description": "Severe chemical solvent smell and oily drain water in industrial area.",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "incident_time": "2026-10-08T09:00:00Z"
+    },
+    "reportB": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor Subsequent Unrelated Event",
+      "category": "pollution",
+      "description": "Intense solvent vapors and petroleum odor rising from open drain.",
+      "latitude": 12.973600000000001,
+      "longitude": 77.5966,
+      "incident_time": "2026-10-18T09:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": false
+  },
+  {
+    "pairId": "PAIR-091",
+    "scenarioCategory": "Nearby Same City Different Incident (Marina Oil vs Adyar River Plastic)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen",
+      "category": "pollution",
+      "description": "Dark oily sheen and strong petroleum smell on Marina shoreline.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Adyar River Plastic Waste Accumulation",
+      "category": "pollution",
+      "description": "Dense plastic bottles and packaging accumulating along river bank.",
+      "latitude": 13.05,
+      "longitude": 80.28,
+      "incident_time": "2026-10-01T09:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-092",
+    "scenarioCategory": "Nearby Same City Different Incident (Marina Oil vs Velachery Dumping)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen",
+      "category": "pollution",
+      "description": "Dark oily sheen and strong petroleum smell on Marina shoreline.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Velachery Roadside Debris Dumping",
+      "category": "illegal dumping",
+      "description": "Broken tiles concrete blocks and construction debris dumped roadside.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-01T09:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-093",
+    "scenarioCategory": "Nearby Same City Different Incident (Guindy Fire vs Vandalur Deer)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire",
+      "category": "forest fire",
+      "description": "Smoke rising from dry brush near reserve boundary.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Vandalur Injured Deer Observation",
+      "category": "wildlife incident",
+      "description": "Injured deer standing beside forest access road unable to walk.",
+      "latitude": 12.87,
+      "longitude": 80.225,
+      "incident_time": "2026-10-02T16:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-094",
+    "scenarioCategory": "Nearby Same City Different Incident (Velachery Dumping vs Adyar River Plastic)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Velachery Roadside Debris Dumping",
+      "category": "illegal dumping",
+      "description": "Broken tiles concrete blocks and construction debris dumped roadside.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-03T09:30:00Z"
+    },
+    "reportB": {
+      "title": "Adyar River Plastic Waste Accumulation",
+      "category": "pollution",
+      "description": "Dense plastic bottles and packaging accumulating along river bank.",
+      "latitude": 13.05,
+      "longitude": 80.28,
+      "incident_time": "2026-10-03T11:30:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-095",
+    "scenarioCategory": "Nearby Same City Different Incident (Guindy Fire vs Marina Oil)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire",
+      "category": "forest fire",
+      "description": "Smoke rising from dry brush near reserve boundary.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Marina Beach Oil Sheen",
+      "category": "pollution",
+      "description": "Dark oily sheen and strong petroleum smell on Marina shoreline.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-02T16:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-096",
+    "scenarioCategory": "Nearby Same City Different Incident (Ambattur Sewage vs Velachery Dumping)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Ambattur Sewage Line Overflow",
+      "category": "water contamination",
+      "description": "Untreated domestic sewage flooding street from ruptured sewer main.",
+      "latitude": 13.09,
+      "longitude": 80.16,
+      "incident_time": "2026-10-10T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Velachery Roadside Debris Dumping",
+      "category": "illegal dumping",
+      "description": "Broken tiles concrete blocks and construction debris dumped roadside.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-10T10:00:00.000Z"
+    },
+    "expectedGeoEligible": true,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-097",
+    "scenarioCategory": "Distant Petroleum/Chemical (Chennai vs Bengaluru)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen",
+      "category": "pollution",
+      "description": "Petroleum slick washing onto sandy shore near fishing boats.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor",
+      "category": "pollution",
+      "description": "Acrid chemical fumes and oily film in stormwater channel.",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-098",
+    "scenarioCategory": "Distant Fire/Smoke (Guindy vs Tirupati)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire",
+      "category": "forest fire",
+      "description": "Charred scrubland and small burning patches near forest trail.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Tirupati Foothills Brush Fire",
+      "category": "forest fire",
+      "description": "Wildfire flames creeping along dry ridge forest vegetation.",
+      "latitude": 13.6288,
+      "longitude": 79.4192,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-099",
+    "scenarioCategory": "Distant Dumping/Waste (Velachery vs Vellore)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Velachery Roadside Debris Dumping",
+      "category": "illegal dumping",
+      "description": "Demolition waste and masonry rubble blocking public pedestrian pathway.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-03T09:30:00Z"
+    },
+    "reportB": {
+      "title": "Vellore Canal Chemical Discoloration",
+      "category": "water contamination",
+      "description": "Industrial wastewater discharge causing pungent fumes and green water.",
+      "latitude": 12.9165,
+      "longitude": 79.1325,
+      "incident_time": "2026-10-03T09:30:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-100",
+    "scenarioCategory": "Distant Forest Fire (Coimbatore vs Tirupati)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Coimbatore Industrial Smoke Plume",
+      "category": "forest fire",
+      "description": "Hillside brush fire smoke and burning vegetation haze.",
+      "latitude": 11.0168,
+      "longitude": 76.9558,
+      "incident_time": "2026-10-07T08:30:00Z"
+    },
+    "reportB": {
+      "title": "Tirupati Foothills Brush Fire",
+      "category": "forest fire",
+      "description": "Scrub fire sending gray smoke over pilgrimage access route.",
+      "latitude": 13.6288,
+      "longitude": 79.4192,
+      "incident_time": "2026-10-07T08:30:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-101",
+    "scenarioCategory": "Distant Industrial Chemical (Bengaluru vs Madurai)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor",
+      "category": "pollution",
+      "description": "Strong petroleum and solvent odor near industrial factory gates.",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "incident_time": "2026-10-08T09:00:00Z"
+    },
+    "reportB": {
+      "title": "Madurai River Chemical Dumping",
+      "category": "water contamination",
+      "description": "Strong dye odor and discolored runoff entering riverbed.",
+      "latitude": 9.9252,
+      "longitude": 78.1198,
+      "incident_time": "2026-10-08T09:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-102",
+    "scenarioCategory": "Distant Creek Discharge (Ennore vs Madurai River)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Ennore Tidal Creek Runoff",
+      "category": "pollution",
+      "description": "Chemical film and dark discolored plume spreading in creek water.",
+      "latitude": 13.2,
+      "longitude": 80.32,
+      "incident_time": "2026-10-09T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Madurai River Chemical Dumping",
+      "category": "water contamination",
+      "description": "Dark chemical discharge entering river water near Madurai bridge.",
+      "latitude": 9.9252,
+      "longitude": 78.1198,
+      "incident_time": "2026-10-09T07:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-103",
+    "scenarioCategory": "Distant Sewage/Canal (Ambattur vs Vellore)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Ambattur Sewage Line Overflow",
+      "category": "water contamination",
+      "description": "Untreated domestic sewage flooding street from ruptured sewer main.",
+      "latitude": 13.09,
+      "longitude": 80.16,
+      "incident_time": "2026-10-10T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Vellore Canal Chemical Discoloration",
+      "category": "water contamination",
+      "description": "Discolored canal stream with strong chemical stench near culvert.",
+      "latitude": 12.9165,
+      "longitude": 79.1325,
+      "incident_time": "2026-10-10T08:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-104",
+    "scenarioCategory": "Wildlife vs Forest Fire (Vandalur vs Guindy)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Vandalur Injured Deer Observation",
+      "category": "wildlife incident",
+      "description": "Injured deer standing beside forest access road unable to walk.",
+      "latitude": 12.87,
+      "longitude": 80.225,
+      "incident_time": "2026-10-05T06:30:00Z"
+    },
+    "reportB": {
+      "title": "Guindy Reserve Scrub Fire",
+      "category": "forest fire",
+      "description": "Charred scrubland and small burning patches near forest trail.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-05T06:30:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-105",
+    "scenarioCategory": "Plastic Trash vs Sewage (Adyar vs Ambattur)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Adyar River Plastic Waste Accumulation",
+      "category": "pollution",
+      "description": "Large floating mat of disposable plastic trash choking river outlet.",
+      "latitude": 13.05,
+      "longitude": 80.28,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "reportB": {
+      "title": "Ambattur Sewage Line Overflow",
+      "category": "water contamination",
+      "description": "Severe sewage overflow inundating roadside ditch and pavement.",
+      "latitude": 13.09,
+      "longitude": 80.16,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-106",
+    "scenarioCategory": "Debris Dumping vs Creek Runoff (Velachery vs Ennore)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Velachery Roadside Debris Dumping",
+      "category": "illegal dumping",
+      "description": "Illegal pile of building refuse dumped beside storm drain.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-03T09:30:00Z"
+    },
+    "reportB": {
+      "title": "Ennore Tidal Creek Runoff",
+      "category": "pollution",
+      "description": "Discoloration and oily residue observed along tidal creek bank.",
+      "latitude": 13.2,
+      "longitude": 80.32,
+      "incident_time": "2026-10-03T09:30:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-107",
+    "scenarioCategory": "Distant Oil vs Dye (Marina vs Madurai)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen",
+      "category": "pollution",
+      "description": "Black oil-like residue floating in seawater along promenade.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Madurai River Chemical Dumping",
+      "category": "water contamination",
+      "description": "Industrial dye effluents turning river water purple and foul.",
+      "latitude": 9.9252,
+      "longitude": 78.1198,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-108",
+    "scenarioCategory": "Smoke vs Solvent (Guindy vs Bengaluru)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire",
+      "category": "forest fire",
+      "description": "Smoke rising from dry brush near reserve boundary.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor",
+      "category": "pollution",
+      "description": "Severe chemical solvent smell and oily drain water in industrial area.",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-109",
+    "scenarioCategory": "Discolored Stream vs Sewage (Vellore vs Ambattur)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Vellore Canal Chemical Discoloration",
+      "category": "water contamination",
+      "description": "Industrial wastewater discharge causing pungent fumes and green water.",
+      "latitude": 12.9165,
+      "longitude": 79.1325,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Ambattur Sewage Line Overflow",
+      "category": "water contamination",
+      "description": "Black wastewater overflowing onto public road with foul odor.",
+      "latitude": 13.09,
+      "longitude": 80.16,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-110",
+    "scenarioCategory": "River Litter vs Hill Fire (Adyar vs Tirupati)",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Adyar River Plastic Waste Accumulation",
+      "category": "pollution",
+      "description": "Plastic containers and domestic litter trapped in river vegetation.",
+      "latitude": 13.05,
+      "longitude": 80.28,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "reportB": {
+      "title": "Tirupati Foothills Brush Fire",
+      "category": "forest fire",
+      "description": "Brush burning and charred trees observed on lower hill slopes.",
+      "latitude": 13.6288,
+      "longitude": 79.4192,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": true
+  },
+  {
+    "pairId": "PAIR-111",
+    "scenarioCategory": "Disjoint Location & Topic",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Marina Beach Oil Sheen",
+      "category": "pollution",
+      "description": "Dark oily sheen and strong petroleum smell on Marina shoreline.",
+      "latitude": 13.049,
+      "longitude": 80.282,
+      "incident_time": "2026-10-01T07:00:00Z"
+    },
+    "reportB": {
+      "title": "Tirupati Foothills Brush Fire",
+      "category": "forest fire",
+      "description": "Scrub fire sending gray smoke over pilgrimage access route.",
+      "latitude": 13.6288,
+      "longitude": 79.4192,
+      "incident_time": "2026-10-12T15:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": false
+  },
+  {
+    "pairId": "PAIR-112",
+    "scenarioCategory": "Disjoint Location & Topic",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Guindy Reserve Scrub Fire",
+      "category": "forest fire",
+      "description": "Smoke rising from dry brush near reserve boundary.",
+      "latitude": 12.969,
+      "longitude": 80.168,
+      "incident_time": "2026-10-02T14:00:00Z"
+    },
+    "reportB": {
+      "title": "Madurai River Chemical Dumping",
+      "category": "water contamination",
+      "description": "Untreated textile chemical waste floating in river stream.",
+      "latitude": 9.9252,
+      "longitude": 78.1198,
+      "incident_time": "2026-10-11T11:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": false
+  },
+  {
+    "pairId": "PAIR-113",
+    "scenarioCategory": "Disjoint Location & Topic",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Velachery Roadside Debris Dumping",
+      "category": "illegal dumping",
+      "description": "Broken tiles concrete blocks and construction debris dumped roadside.",
+      "latitude": 13.066,
+      "longitude": 80.245,
+      "incident_time": "2026-10-03T09:30:00Z"
+    },
+    "reportB": {
+      "title": "Ambattur Sewage Line Overflow",
+      "category": "water contamination",
+      "description": "Severe sewage overflow inundating roadside ditch and pavement.",
+      "latitude": 13.09,
+      "longitude": 80.16,
+      "incident_time": "2026-10-10T08:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": false
+  },
+  {
+    "pairId": "PAIR-114",
+    "scenarioCategory": "Disjoint Location & Topic",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Vellore Canal Chemical Discoloration",
+      "category": "water contamination",
+      "description": "Stream water appears vivid dark green with acrid chemical odor.",
+      "latitude": 12.9165,
+      "longitude": 79.1325,
+      "incident_time": "2026-10-04T08:00:00Z"
+    },
+    "reportB": {
+      "title": "Ennore Tidal Creek Runoff",
+      "category": "pollution",
+      "description": "Surface sheen and slight chemical odor near creek bridge channel.",
+      "latitude": 13.2,
+      "longitude": 80.32,
+      "incident_time": "2026-10-09T07:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": false
+  },
+  {
+    "pairId": "PAIR-115",
+    "scenarioCategory": "Disjoint Location & Topic",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Vandalur Injured Deer Observation",
+      "category": "wildlife incident",
+      "description": "Injured deer standing beside forest access road unable to walk.",
+      "latitude": 12.87,
+      "longitude": 80.225,
+      "incident_time": "2026-10-05T06:30:00Z"
+    },
+    "reportB": {
+      "title": "Peenya Bengaluru Chemical Solvent Odor",
+      "category": "pollution",
+      "description": "Acrid chemical fumes and oily film in stormwater channel.",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "incident_time": "2026-10-08T09:00:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": false
+  },
+  {
+    "pairId": "PAIR-116",
+    "scenarioCategory": "Disjoint Location & Topic",
+    "groundTruth": 0,
+    "reportA": {
+      "title": "Adyar River Plastic Waste Accumulation",
+      "category": "pollution",
+      "description": "Dense plastic bottles and packaging accumulating along river bank.",
+      "latitude": 13.05,
+      "longitude": 80.28,
+      "incident_time": "2026-10-06T10:00:00Z"
+    },
+    "reportB": {
+      "title": "Coimbatore Industrial Smoke Plume",
+      "category": "forest fire",
+      "description": "Wildfire smoke spreading over Coimbatore foothill forests.",
+      "latitude": 11.0168,
+      "longitude": 76.9558,
+      "incident_time": "2026-10-07T08:30:00Z"
+    },
+    "expectedGeoEligible": false,
+    "expectedTempEligible": false
+  }
+]
